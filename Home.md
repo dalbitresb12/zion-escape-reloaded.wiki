@@ -1,4 +1,4 @@
-### Bienvenido a la wiki de Zion Escape Reloaded
+### ¡Bienvenido a la wiki de Zion Escape Reloaded!
 
 El diagrama de clases fue diseñado utilizando la herramienta [YUML](https://yuml.me):
 
