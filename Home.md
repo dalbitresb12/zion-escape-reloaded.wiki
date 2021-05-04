@@ -5,7 +5,7 @@ El diagrama de clases fue diseñado utilizando la herramienta [YUML](https://yum
 <details>
 <summary>Click para ver imagen</summary>
 
-![Diagrama](https://yuml.me/progra2/TFupdate.svg)
+![Diagrama](https://yuml.me/progra2/TFupdate.jpg)
 
 </details>
 
