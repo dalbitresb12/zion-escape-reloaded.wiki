@@ -1,6 +1,6 @@
 ### Bienvenido a la wiki de Zion Escape Reloaded
 
-El diagrama de clases fue diseñado utilizando la herramienta [YUML](https://yuml.me/progra2/edit/TFupdate):
+El diagrama de clases fue diseñado utilizando la herramienta [YUML](https://yuml.me):
 
 <details>
 <summary>Click para ver imagen</summary>
